@@ -1,4 +1,4 @@
 void main(){
 String nom="Alice",
-print ("nom")
+print ("nom"),
 }
